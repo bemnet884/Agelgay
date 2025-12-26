@@ -1,0 +1,8 @@
+
+{
+  "name": "Agelgay - National Public Service Information AI",
+  "description": "An AI-powered information system for Ethiopian citizens to access verified government service information in multiple languages.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
